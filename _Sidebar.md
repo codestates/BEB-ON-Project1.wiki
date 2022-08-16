@@ -1,7 +1,4 @@
--프로젝트 소개
--팀 룰
--각 팀 원의 포지션과 Worklog
--와이어프레임
--DB 스키마
--문서 링크
--기타
+<h1> Wiki Home </h1>
+<ul> 
+<li> Project intro </li>
+</ul>
