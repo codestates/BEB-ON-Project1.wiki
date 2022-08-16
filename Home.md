@@ -1,1 +1,1 @@
-Welcome to the BEB-ON-Project1 wiki!
+BEB 5기 1팀 Kim2Oh2의 첫번째 프로젝트, 오픈씨(OpenSea) 클론 코딩 프로젝트의 위키 입니다!
