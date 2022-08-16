@@ -8,14 +8,14 @@
   * Explore 기능 구현
   * Activity 페이지 구현
 
-## 김도영
+## [김도영](https://github.com/bcdy19)
 * Position: Front-End
 * Stack : NODE js, React-Native, React-Hooks, React-Navigation, React-Native-Element, Firebase-DB
 * Contribution :
   * Mypage 페이지 구현
   * NFT detail 페이지 구현
 
-## 오하영
+## [오하영](https://github.com/Hayoung5)
 * Position: Front-End, Smart-Contract
 * Stack : NODE js, React-Hooks, React-Native-Element, Firebase-DB
 * Contribution :
@@ -24,7 +24,7 @@
   * ProceedManage 기능 구현
   * Firebase db 생성, 연동
 
-## 오정헌
+## [오정헌](https://github.com/JSND-OJ00)
 * Position: Front-End, Smart-Contract, Back-End
 * Stack : NODE js, React-Hooks, React-Native-Element, Firebase-DB
 * Contribution :
