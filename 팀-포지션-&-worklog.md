@@ -1,7 +1,8 @@
 ## 김다한
 * Position: Front-End
 * Stack : NODE js, React-Native, React-Hooks, React-Navigation, React-Native-Element, Firebase-DB
-* Contribution : * Home 페이지 구현 (로그인)
+* Contribution :
+> *Home 페이지 구현 (로그인)
  * Nav 구현
 ** Footer 구현
 ** Explore 기능 구현
