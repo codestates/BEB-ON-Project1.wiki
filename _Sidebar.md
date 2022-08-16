@@ -6,5 +6,5 @@
 <li> 🛠 와이어프레임 </li>
 <li> <a href="https://github.com/codestates/BEB-ON-Project1/wiki/DB-Schema"> ⚙️ DB 스키마 </a> </li>
 <li> <a href="https://github.com/codestates/BEB-ON-Project1/wiki/Flow-Chart"> 📊 Flow Chart </a> </li>
-<li> </li>
+<li> <a href=""> 🎨 UI 디자인 </a> </li>
 </ul>
