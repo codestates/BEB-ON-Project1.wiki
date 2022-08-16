@@ -24,6 +24,7 @@
   * BuyNFT 기능 구현
   * ProceedManage 기능 구현
   * Firebase db 생성, 연동
+  * 깃허브 관리, 통합
 
 ## [오정헌](https://github.com/JSND-OJ00)
 * Position: Front-End, Smart-Contract, Back-End
